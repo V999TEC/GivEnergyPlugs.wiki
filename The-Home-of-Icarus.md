@@ -12,7 +12,7 @@ Have fun and take a look at the README at https://github.com/V999TEC/GivEnergyPl
 The goal I am trying to achieve is to be able to record the power usage of a specific device (say a Bread Maker / Washing Machine / Dishwasher etc.) and store that pattern of usage in a log file that can be input to the __Octopussy__ project.
 While the __Octopussy__ project can visually show the cheapest average import times for various fixed periods, it can do better by knowing the pattern of energy usage of a device.
 
-## The Break Maker example
+## The Bread Maker example
 
 For example, a Bread Maker may take four or five hours to run it does not use the energy evenly.
 There are times when it is using 500 watts but mostly it is resting, using very little power.
