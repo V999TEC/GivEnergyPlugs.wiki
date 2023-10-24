@@ -100,7 +100,7 @@ SwindonIcarus.properties "plug E" 2023-10-21T10:40Z 2023-10-21T15:40Z
 2023-10-21T14:38:35Z	  215.1	watts for	       5	seconds	     1075.50 watt-seconds (   467990.66 accumulated)
 2023-10-21T14:38:40Z	  609.9	watts for	      28	seconds	    17077.20 watt-seconds (   485067.84 accumulated)
 2023-10-21T14:39:08Z	    0.0	watts for	     195	seconds	        0.00 watt-seconds (   485067.84 accumulated)
-1 day(s) from: 11:42 on day 294 to 15:42 on day 294    0.135 kWhr consumed by plug E (1348 secs using power)
+1 day(s) from: 11:42 on day 294 to 15:42 on day 294    0.135 kWhr consumed via plug E (1348 secs using power)
 ```
 The stdout from java -jar plugs.jar my.properties my_alias start_time stop_time
 can be trimmed to capture the energy usage profile into a log file for use by __Octopussy__
